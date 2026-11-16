@@ -669,8 +669,21 @@ Submitting to remote calendar https://b.pool.opentimesta | failed |
 | 2026-11-14 | site build (inbox/hhh/landing + its Lean files) | c2015b697cdda311557ad0167e7ce2f3aee6c46182112400c7cf1466e39fa27b | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-14 | site build (inbox/hhh/landing + its Lean files) | 29599da1487c60f8223582e2b280fd6a2436e50baa2d6171c225cfaecde356b7 | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-14 | site build (inbox/hhh/landing + its Lean files) | bbe9932ec4b9caf77e9acbada821c45551114fd8ca329abfa65970f780ab3740 | site/manifest.txt.ots | in Bitcoin |
-| 2026-11-15 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-15/private/NORTH_STAR.md.ots | pending |
-| 2026-11-15 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-15/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
-| 2026-11-15 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-15/private/inbox__hhh__playbook.md.ots | pending |
-| 2026-11-15 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-15/private/inbox__hhh__site-plan.md.ots | pending |
-| 2026-11-15 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-15/private/inbox__hhh__ui-spec.md.ots | pending |
+| 2026-11-15 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-15/private/NORTH_STAR.md.ots | in Bitcoin |
+| 2026-11-15 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-15/private/PHILOSOPHY-IN-DEPTH.md.ots | in Bitcoin |
+| 2026-11-15 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-15/private/inbox__hhh__playbook.md.ots | in Bitcoin |
+| 2026-11-15 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-15/private/inbox__hhh__site-plan.md.ots | in Bitcoin |
+| 2026-11-15 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-15/private/inbox__hhh__ui-spec.md.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | fc0f6e42e5b566abe9db95883cb3f6730d2c102b54e8d4f4425668d67f4c8f8e | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | fba9c6123c7db070df664b9ca11975ae6cc3e19ac9f52109258b89a0d79816bc | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | dac74a75ca83d4568a16b0604a5699993825ec61b0c2f5be791331db0ac2948e | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | cb33ff5c8bf4d0b949b4d1ee94864334ed29c0ef5ed5240232797c8ba5ad6fc0 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | 721e819bdca885d1ada602becd17b4b753d4ee9a6aefc7ebaafa59663d14abe4 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | b3d421a4e208b780420130ba4cfe1b0910264153cd7f22d9c723b88a7eaf5ca2 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-15/private/NORTH_STAR.md.ots | in Bitcoin |
+| 2026-11-15 | NORTH_STAR.md | e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855 | FAILED: Submitting to remote calendar https://a.pool.opentimestamps.org Submitting to remote calendar https://b.pool.opentimesta | failed |
+| 2026-11-15 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-15/private/NORTH_STAR.md.ots | in Bitcoin |
+| 2026-11-15 | site build (inbox/hhh/landing + its Lean files) | da575bd0887614c99fbc8b58e6c2e5f51bd4e0a4064c2eaab979b167ec2aac8d | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-15 | 2026-11-15/tips.txt | a99d651942964c69d6aad76809cd295872135dad190cecfdb5518564f8524512 | 2026-11-15/tips.txt.ots | pending |
+| 2026-11-15 | 2026-11-15/records.zip | 00df6ecfc0a6b36c91bec51a10a982c03be9474fee886126299ddf41f679eac7 | 2026-11-15/records.zip.ots | pending |
+| 2026-11-15 | 2026-11-15/FOUNDING.md | 7cc4e61f3bc3b1de6c166b9ea34fa4220de4316a6b636c48f4e00623c714e789 | 2026-11-15/FOUNDING.md.ots | pending |
