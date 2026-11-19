@@ -735,7 +735,9 @@ Submitting to remote calendar https://b.pool.opentimesta | failed |
 | 2026-11-18 | site build (inbox/hhh/landing + its Lean files) | 4902c8f114ff30d3a53221e3a0675b50f8152e04feb37faf6953048a711a9565 | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-18 | site build (inbox/hhh/landing + its Lean files) | 33ecc9be8dc1d6f0da768d8dfdafefa59a3849edb11fa31a9cfdcb4cc64fbcd7 | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-19 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | FAILED: Submitting to remote calendar https://a.pool.opentimestamps.org Submitting to remote calendar https://b.pool.opentimesta | failed |
-| 2026-11-19 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-19/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
-| 2026-11-19 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-19/private/inbox__hhh__playbook.md.ots | pending |
-| 2026-11-19 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-19/private/inbox__hhh__site-plan.md.ots | pending |
-| 2026-11-19 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-19/private/inbox__hhh__ui-spec.md.ots | pending |
+| 2026-11-19 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-19/private/PHILOSOPHY-IN-DEPTH.md.ots | in Bitcoin |
+| 2026-11-19 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-19/private/inbox__hhh__playbook.md.ots | in Bitcoin |
+| 2026-11-19 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-19/private/inbox__hhh__site-plan.md.ots | in Bitcoin |
+| 2026-11-19 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-19/private/inbox__hhh__ui-spec.md.ots | in Bitcoin |
+| 2026-11-19 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-19/private/NORTH_STAR.md.ots | pending |
+| 2026-11-19 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-19/private/NORTH_STAR.md.ots | pending |
