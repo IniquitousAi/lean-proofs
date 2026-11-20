@@ -71,6 +71,43 @@ theorem trust_bounded (founder verified : Bool) : 0 < trust founder verified ∧
 theorem verified_raises_trust : trust false false < trust false true := by
   unfold trust; norm_num
 
+/-! ## Predictions (ORD-1120-PREDICT1): labeled, scored, and never part of work score or rank -/
+
+/-- What a logged row is: work that earns credit, a prediction, or a taste call. -/
+inductive Kind | work | prediction | taste
+  deriving DecidableEq
+
+/-- A logged row: who, what kind, and an amount. -/
+structure LRow (P : Type) where
+  who : P
+  kind : Kind
+  amount : ℚ
+
+/-- The work score reads only work rows. -/
+def workScore {P : Type} [DecidableEq P] (log : List (LRow P)) (a : P) : ℚ :=
+  ((log.filter fun r => r.who = a ∧ r.kind = Kind.work).map LRow.amount).sum
+
+/-- Adding prediction or taste rows, anywhere in the log, never changes anyone's work score, so
+never their rank. -/
+theorem predictions_never_change_score {P : Type} [DecidableEq P] (log extra : List (LRow P)) (a : P)
+    (h : ∀ r ∈ extra, r.kind ≠ Kind.work) :
+    workScore (log ++ extra) a = workScore log a := by
+  unfold workScore
+  rw [List.filter_append, List.map_append, List.sum_append]
+  have : extra.filter (fun r => r.who = a ∧ r.kind = Kind.work) = [] := by
+    rw [List.filter_eq_nil_iff]
+    intro r hr
+    simp [h r hr]
+  rw [this]
+  simp
+
+/-- The Brier score of one forecast `p ∈ [0, 1]` of an event that happened (`o = 1`) or not
+(`o = 0`) lies in `[0, 1]`. -/
+theorem brier_bounded (p o : ℝ) (hp0 : 0 ≤ p) (hp1 : p ≤ 1) (ho : o = 0 ∨ o = 1) :
+    0 ≤ (p - o) ^ 2 ∧ (p - o) ^ 2 ≤ 1 := by
+  refine ⟨sq_nonneg _, ?_⟩
+  rcases ho with rfl | rfl <;> nlinarith
+
 end Impact
 
 namespace Credit
