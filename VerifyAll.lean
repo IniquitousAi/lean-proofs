@@ -436,3 +436,10 @@ end PhysicsLane
 #print axioms DanielTrust.false_check_never_raises
 #print axioms DanielTrust.score_bounds
 #print axioms PvsNP.sat_check_is_fast_and_right
+-- The leaderboard's fairness and impact proofs (ORD-1120-LEADERGATE1), checked by every full build.
+#print axioms Credit.equal_work_equal_credit
+#print axioms Credit.rank_ignores_money_signup
+#print axioms Credit.root_receives_chain_share
+#print axioms Impact.mean_scale_invariant
+#print axioms Impact.band_shrinks
+#print axioms Impact.trust_bounded

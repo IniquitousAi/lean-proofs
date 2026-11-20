@@ -6,6 +6,8 @@ import LeanProofs.Cheap
 import LeanProofs.Root
 import LeanProofs.RootPick
 import LeanProofs.Founder
+import LeanProofs.Credit
+import LeanProofs.Impact
 import LeanProofs.Calculus
 import LeanProofs.Series
 import LeanProofs.CalculusLog
