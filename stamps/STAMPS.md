@@ -744,8 +744,21 @@ Submitting to remote calendar https://b.pool.opentimesta | failed |
 | 2026-11-19 | site build (inbox/hhh/landing + its Lean files) | 5bdc5745118e64744ff4f9ca86626d459cb9b0729623921f7d93eb3d25f9cab9 | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-19 | site build (inbox/hhh/landing + its Lean files) | 95c3e71dce7b789005c590e17a319624be18fe6f79e5043b21ebccf133674673 | site/manifest.txt.ots | in Bitcoin |
 | 2026-11-19 | site build (inbox/hhh/landing + its Lean files) | 1677594c197e547390921d5245c75417d6559b1b6ed9d0bd910918b74d3e7d75 | site/manifest.txt.ots | in Bitcoin |
-| 2026-11-20 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-20/private/NORTH_STAR.md.ots | pending |
-| 2026-11-20 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-20/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
-| 2026-11-20 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-20/private/inbox__hhh__playbook.md.ots | pending |
-| 2026-11-20 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-20/private/inbox__hhh__site-plan.md.ots | pending |
-| 2026-11-20 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-20/private/inbox__hhh__ui-spec.md.ots | pending |
+| 2026-11-20 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-20/private/NORTH_STAR.md.ots | in Bitcoin |
+| 2026-11-20 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-20/private/PHILOSOPHY-IN-DEPTH.md.ots | in Bitcoin |
+| 2026-11-20 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-20/private/inbox__hhh__playbook.md.ots | in Bitcoin |
+| 2026-11-20 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-20/private/inbox__hhh__site-plan.md.ots | in Bitcoin |
+| 2026-11-20 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-20/private/inbox__hhh__ui-spec.md.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 5353da176ed19bd8b2068f75bd97601b6ab38b8235fc1241d88834c591a2dbf7 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 42f215756de2074320b64d18ca64cfee84ee51a11338c8e991485c1068188b1c | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | a4dbf853a1859a974516a1528c5a8403636fb43e68747e719f97c145b7513d90 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 1cf820936cab9419355b5f185f683c2725da188402e581515442b79c91871d25 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | b79057a58f64722306609d961e86726654cb95e761956d6ed6e1990d07784c40 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 36fee9c15d3dcb38a89711f87506c1e065e7584454e914a1c981c64c00e798d3 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 810cdcac85557917bd2d6e7979d7f6f3aa8c64a5d7e327af67abccb085940da7 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-20 | site build (inbox/hhh/landing + its Lean files) | 3a98e59062d61955c3e05c23314f101ad083310f7d0071ca4dd06a491780ada1 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-21 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-21/private/NORTH_STAR.md.ots | pending |
+| 2026-11-21 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-21/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
+| 2026-11-21 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-21/private/inbox__hhh__playbook.md.ots | pending |
+| 2026-11-21 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-21/private/inbox__hhh__site-plan.md.ots | pending |
+| 2026-11-21 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-21/private/inbox__hhh__ui-spec.md.ots | pending |
