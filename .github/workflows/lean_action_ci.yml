@@ -1,15 +1,18 @@
 name: Lean Action CI
 
+# Builds the proofs with the standard Lean action. The full proof check (source audit, VerifyAll, kernel replay, second
+# kernel) is the other workflow, verify.yml ("Verify (check.sh)").
+# (2026-11-27: this workflow failed on every push, 54 of 54 runs, always at the last step, the documentation builder
+#  leanprover-community/docgen-action@v1, which builds and publishes a documentation website to GitHub Pages; the checkout and
+#  the lean-action build steps passed. The proofs repo publishes no documentation site, so that step and the Pages
+#  permissions it needed are removed, and the commit shows the build's real result.)
 on:
   push:
   pull_request:
   workflow_dispatch:
 
-# Sets permissions of the GITHUB_TOKEN to allow deployment to GitHub Pages
 permissions:
-  contents: read # Read access to repository contents
-  pages: write # Write access to GitHub Pages
-  id-token: write # Write access to ID tokens
+  contents: read
 
 jobs:
   build:
@@ -18,4 +21,3 @@ jobs:
     steps:
       - uses: actions/checkout@v7
       - uses: leanprover/lean-action@v1
-      - uses: leanprover-community/docgen-action@v1

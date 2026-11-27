@@ -128,10 +128,11 @@ step "6/6 nanoda: a second, independent kernel (Rust) checks every headline theo
 # A proof stays Proven only when both kernels accept it: Lean's own (step 5) and nanoda, written separately in Rust
 # (github.com/ammkrn/nanoda_lib), reading what lean4export writes. Only the headline theorems and everything they rest on are
 # exported (a whole-Mathlib export is huge). Tools: ../external/nanoda_lib (cargo build --release) and ../external/lean4export
-# (tag v4.35.0, lake build); the GitHub Action builds both the same way. A planted change to a proven number is refused (vibe-lab tests/test_nanoda_planted.py).
+# (tag v4.35.0, lake build); scripts/second_kernel.sh builds both, the same way the GitHub Action does. A planted change to a
+# proven number is refused (tested outside this repository; that test is not in it yet).
 NANODA=../external/nanoda_lib/target/release/nanoda_bin; [ -x "$NANODA.exe" ] && NANODA=$NANODA.exe   # (pinned: nanoda d0a02cc)
 EXPORT=../external/lean4export/.lake/build/bin/lean4export; [ -x "$EXPORT.exe" ] && EXPORT=$EXPORT.exe
-[ -x "$NANODA" ] && [ -x "$EXPORT" ] || { echo "nanoda: not installed (see the comment above step 6)"; exit 1; }
+[ -x "$NANODA" ] && [ -x "$EXPORT" ] || { echo "nanoda: not installed. Run bash scripts/second_kernel.sh once (it needs Rust: https://rustup.rs), then ./check.sh again."; exit 1; }
 names=$(grep '^#print axioms' VerifyAll.lean | awk '{print $3}' | tr '\n' ' ')
 mkdir -p .lake/nanoda
 t0=$(date +%s)

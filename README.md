@@ -9,8 +9,6 @@ Mathlib. Each theorem says, about the problem's own objects (every roll, hand, w
 chance equals one exact number, for example that a random shuffle of 20 cards has exactly 55835135/15519504 cycles on
 average. One command, `./check.sh`, re-checks everything from scratch and writes what it saw to `AUDIT.log`.
 
-Private by design until every internal check is perfected; the browser example works either way.
-
 The problems come from the answer bank (100 problems with known exact answers) and from the simulator engine that
 checks it. 48 problems are Proven here: 45 of the bank's 100, plus 3 the engine adds
 (p48_third_success_by_twelve, p65_trap_bridge_aces_kings, p69_trap_twenty_dice_low_tail). No problem with a Lean theorem is held back: all of them are Proven. The other 55 bank problems have no Lean proof yet and are listed at
@@ -37,8 +35,8 @@ starts, strongest first:
    `Classical.choice` (if something exists, one may be picked; this is where "true or false" comes from). All 48 problems.
 
 And the machine: two kernels written separately (Lean's own, and nanoda in Rust) must both accept every headline proof, so
-trusting one program is not enough to fool it. A planted change to a proven number is refused (vibe-lab
-`tests/test_nanoda_planted.py`). Lean 4.35.0 is past the 4.32.2 fix for a kernel bug that let a crafted proof of False through.
+trusting one program is not enough to fool it. A planted change to a proven number is refused (tested outside this
+repository; that test is not in it yet, so it cannot be rerun from here). Lean 4.35.0 is past the 4.32.2 fix for a kernel bug that let a crafted proof of False through.
 
 ## Scoreboard (Measured: `runs/lean_gate.json` of the answer-bank engine, 2026-10-27T21:12:21, and `./check.sh` on 2026-10-28)
 
@@ -51,7 +49,7 @@ trusting one program is not enough to fool it. A planted change to a proven numb
 | Proven, engine problems beyond the bank | 3 |
 | Headline statements restated in `VerifyAll.lean`: 49 for the 48 Proven problems (p32 has two: its equation, the limit equals 4/7, and the convergence statement it comes from), plus Daniel's Root Theorem | 50 |
 | Pass Lean but held at Guess | 0 |
-| Bank problems with no Lean proof yet | 69 |
+| Bank problems with no Lean proof yet | 55 |
 | `sorry`, `admit`, `axiom`, `unsafe`, `extern`, `implemented_by`, `native_decide` in `LeanProofs/` (comments removed) | 0 |
 | Axioms used by the headline theorems | `propext`, `Quot.sound`, `Classical.choice` only |
 
@@ -62,18 +60,22 @@ trusting one program is not enough to fool it. A planted change to a proven numb
    (Reasoned: the site's Mathlib build may differ slightly from the pinned one here). The kernel check takes a while;
    wait for the `#print axioms` line at the end.
 2. **In a GitHub Codespace:** open this repository in a Codespace (Code, Codespaces, Create). The dev container installs
-   elan and downloads Mathlib's prebuilt files on creation. Then run `./check.sh`.
-3. **On your own machine** (needs git, bash, perl, curl and [elan](https://github.com/leanprover/elan); no default
-   toolchain is needed: `./check.sh` runs every Lean command through `lake`, so elan installs and uses the version
-   pinned in `lean-toolchain`, and `leanchecker` comes bundled with that toolchain, nothing extra to install):
+   elan and Rust, downloads Mathlib's prebuilt files and builds the second kernel on creation. Then run `./check.sh`.
+3. **On your own machine** (needs git, bash, perl, curl, [elan](https://github.com/leanprover/elan) and
+   [Rust](https://rustup.rs); no default toolchain is needed: `./check.sh` runs every Lean command through `lake`, so
+   elan installs and uses the version pinned in `lean-toolchain`, and `leanchecker` comes bundled with that toolchain.
+   Step 6 also needs the second kernel, nanoda, and its exporter; `scripts/second_kernel.sh` builds both once in
+   `../external`, pinned to the versions the GitHub Action uses):
 
    ```bash
-   git clone https://github.com/IniquitousAi/lean-proofs && cd lean-proofs && ./check.sh
+   git clone https://github.com/IniquitousAi/lean-proofs && cd lean-proofs && bash scripts/second_kernel.sh && ./check.sh
    ```
 
    Measured: `./check.sh` took 1071 s of wall-clock time on Daniel's PC (Windows 11, Git Bash, Mathlib cache already
    downloaded and the proofs already built once; commit 4996b70; see `AUDIT.log`). A cold machine also downloads
    Lean (about 200 MB) and Mathlib's cache (several GB) and builds `LeanProofs` from scratch, so expect longer.
+4. **On GitHub's computers, nothing to install:** fork this repository, open the fork's Actions tab, turn workflows on,
+   choose "Verify (check.sh)" and press "Run workflow". It runs the same `./check.sh` as every push here does.
 
 What `./check.sh` does, in order, stopping at the first failure:
 
