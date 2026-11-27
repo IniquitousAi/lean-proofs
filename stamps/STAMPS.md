@@ -777,8 +777,28 @@ Submitting to remote calendar https://b.pool.opentimesta | failed |
 | 2026-11-25 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-25/private/inbox__hhh__site-plan.md.ots | in Bitcoin |
 | 2026-11-25 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-25/private/inbox__hhh__ui-spec.md.ots | in Bitcoin |
 | 2026-11-25 | site build (inbox/hhh/landing + its Lean files) | 5b9eb6a30c77d3229ae9a459745f9b9d58ded626e4e5cd32515bc53173f66e8a | site/manifest.txt.ots | in Bitcoin |
-| 2026-11-26 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-26/private/NORTH_STAR.md.ots | pending |
-| 2026-11-26 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-26/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
-| 2026-11-26 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-26/private/inbox__hhh__playbook.md.ots | pending |
-| 2026-11-26 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-26/private/inbox__hhh__site-plan.md.ots | pending |
-| 2026-11-26 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-26/private/inbox__hhh__ui-spec.md.ots | pending |
+| 2026-11-26 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-26/private/NORTH_STAR.md.ots | in Bitcoin |
+| 2026-11-26 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-26/private/PHILOSOPHY-IN-DEPTH.md.ots | in Bitcoin |
+| 2026-11-26 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-26/private/inbox__hhh__playbook.md.ots | in Bitcoin |
+| 2026-11-26 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-26/private/inbox__hhh__site-plan.md.ots | in Bitcoin |
+| 2026-11-26 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-26/private/inbox__hhh__ui-spec.md.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 4277c8862fa2bb9a20b4f55dbb77003b28568132f66af58891a9f0211a322067 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 7abadc103ca54abe1de18835fc76685ad43c258056e06ab2f461925e2f143715 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | b6d4a0c163896cb542557ccdaaf6a427a55b9b38eefc75e364fe8f9faf7a9e41 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 2a60784ac709896029d740cf8e73dc25d0804adaaa2e665a56513078dca5c848 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 013fe9fe5258014555a4072d9373296b3ea839c830bb1280696440484c15e97f | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 78eaaaaad92a7b7f6df3a7dc69700ca14bd3129aafd5d7b620eb1734d8b206d1 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 18202e9acf89ff6533f43f7553e9f9e6124411211c79c204f144ace8e12932fa | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | db07f2bbedfcadc374739039189bc958da1199fbb6da69d4ca69bcb29cde51c0 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 5f52c63fa287053b260289492c9b17af277853da87ca2721f13386389ed70519 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | dddce573967e3f01f613c94bcfbaea001a0311507bbac1c85f78199f0083189c | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 0b6cf5c5e6fb3b3ee99ac54a434eab5354e49ddf1c1cee0887be0be91b39dfc4 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | bbb739def95ec6e82d2ff56473f13da480533d779471432806d0cdcd222bade6 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 834145ab40999a5c13d6569cf76f04850022b6e2e309870c8e6e69614f523734 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 09cc5b72bec5dbffe40da6d6f3292409df74d4e66bc4bbce88a84e8d4c886626 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-26 | site build (inbox/hhh/landing + its Lean files) | 9344242699d8500cf0a60acaad271dd9eed30fd2368e30f0f9a06dad7c502129 | site/manifest.txt.ots | in Bitcoin |
+| 2026-11-27 | NORTH_STAR.md | 5b3a608a893957e5506f8fa70c291737f4469aa879855dd216155aefcabe3b42 | 2026-11-27/private/NORTH_STAR.md.ots | pending |
+| 2026-11-27 | PHILOSOPHY-IN-DEPTH.md | c9ae531aad754306ca2060740b0d7fdd0cee34592aae5e61404d78550be6bb9e | 2026-11-27/private/PHILOSOPHY-IN-DEPTH.md.ots | pending |
+| 2026-11-27 | inbox/hhh/playbook.md | a3c93819d47a3deeffe567bc9e1d5e69473c4a6f2e606895c7b206ac978a01ee | 2026-11-27/private/inbox__hhh__playbook.md.ots | pending |
+| 2026-11-27 | inbox/hhh/site-plan.md | 1046845b79fe93331364cc64431f81f5ff319267a1246b959952b55ef92fd8f6 | 2026-11-27/private/inbox__hhh__site-plan.md.ots | pending |
+| 2026-11-27 | inbox/hhh/ui-spec.md | bb6e625bb76627658e42f79f916f3814dbc9ce06a83b3de4a330ff026c81bd16 | 2026-11-27/private/inbox__hhh__ui-spec.md.ots | pending |
