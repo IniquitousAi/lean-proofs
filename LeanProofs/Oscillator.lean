@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# p98, the oscillator (ORD-1028-BQ)
+# p98, the oscillator
 
 The claim is about every function that obeys y'' + 4y = 0 with y(0) = 1 and y'(0) = 0, not only the one we can write
 down. The proof: take the gap z = y - cos(2t) and its slope z' = y' + 2 sin(2t). The energy z'^2 + 4 z^2 has slope 0

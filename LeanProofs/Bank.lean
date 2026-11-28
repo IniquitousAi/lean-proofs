@@ -21,7 +21,7 @@ theorem p01_dice_sum_seven :
   norm_num
 
 /-- p06, the arithmetic only: C(20,10)/2^20 = 46189/262144. That a 20-step walk returns to its start with chance
-C(20,10)/2^20 is taken from the bank's assumptions here, not proven (CHIEF's note, 2026-10-14). -/
+C(20,10)/2^20 is taken from the bank's assumptions here, not proven (a note of 2026-10-14). -/
 theorem p06_walk_return : ((Nat.choose 20 10 : ℚ) / 2 ^ 20) = 46189 / 262144 := by
   rw [show Nat.choose 20 10 = 184756 by decide]
   norm_num
@@ -106,7 +106,7 @@ theorem p31_markov_weather_four_steps : (weather ^ 4) 0 2 = 2137 / 10000 := by
   simp [weather, Matrix.mul_apply, Fin.sum_univ_three]
   norm_num
 
-/-- p07, for every host the bank allows (CHIEF's audit, 2026-10-15): the first pick is door 0, the car is equally likely behind any
+/-- p07, for every host the bank allows (an audit of 2026-10-15): the first pick is door 0, the car is equally likely behind any
 of the 3 doors, and the host may follow any rule at all that never opens the car's door or the picked one. Switching then finds
 the car behind 2 of the 3 doors, whichever rule the host follows. -/
 theorem p07_any_host : ∀ h : Fin 3 → Fin 3, (∀ c, h c ≠ c ∧ h c ≠ 0) →

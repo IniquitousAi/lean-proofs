@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The series lane (ORD-1028-BQ)
+# The series lane
 
 Bank problems whose answer is an infinite sum. Each is proven the long way round: the exact partial sum after n terms,
 then the limit of those partial sums as n grows. Nothing is estimated or rounded.

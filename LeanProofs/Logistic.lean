@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# p97, logistic growth (ORD-1028-BQ)
+# p97, logistic growth
 
 The claim is about every population that obeys P' = r P (1 - P/100) with r = log 3 and P(0) = 10, not only the curve we
 can write down, f(t) = 100 / (1 + 9 e^(-rt)). The proof: the gap g = P - f obeys g' = c g with c = r (1 - (P + f)/100),

@@ -1,5 +1,5 @@
 /-
-P vs NP, piece 1 (ORD-1029-CR, angle 1 in inbox/hhh/PVSNP_ANGLES.md): checking a proposed answer is easy.
+P vs NP, piece 1 (angle 1): checking a proposed answer is easy.
 A SAT formula in CNF is a list of clauses, each a list of literals (a variable and its sign). Given an assignment of
 true/false to every variable, `evalCNF` says whether the formula is satisfied. Two facts, machine-checked:
   * it is right: true exactly when every clause has a true literal (`evalCNF_correct`);

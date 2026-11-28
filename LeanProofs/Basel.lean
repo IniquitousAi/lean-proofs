@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# p93, the Basel problem (ORD-1028-BQ)
+# p93, the Basel problem
 
 The sum of 1/k^2 over all positive integers is pi^2/6. Mathlib already proves it (`hasSum_zeta_two`, sums from 0, where
 Lean reads 1/0 as 0); this restates it from k = 1, the way the bank asks, so no 1/0 convention is needed to read it.

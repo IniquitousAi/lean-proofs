@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The physics lane (ORD-1028-BQ)
+# The physics lane
 
 Bank problems whose physics is one stated law; what Lean proves is the algebra from that law to the answer. The law itself
 (momentum and energy conserved; a floating body displaces its own weight of water) is the bank's assumption, written into

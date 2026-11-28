@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The calculus lane, part 2 (ORD-1028-BQ)
+# The calculus lane, part 2
 
 p100 needs more than a stock rule: the area comes from an antiderivative found by hand, (log x)^2 / 2, whose slope is
 log(x)/x everywhere on the interval, and the fundamental theorem of calculus (proven in Mathlib) turns that into the area.

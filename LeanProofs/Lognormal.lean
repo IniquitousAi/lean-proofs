@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# p56, the wide lognormal payout (ORD-1028-BQ)
+# p56, the wide lognormal payout
 
 The payout is exp(2Z) for a standard normal Z. Its expected value is the average of exp(2x) over the bell curve, which
 is the normal moment formula (proven in Mathlib: `mgf_fun_id_gaussianReal`) at t = 2: exp(0 * 2 + 1 * 2^2 / 2) = exp 2.

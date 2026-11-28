@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The calculus lane (ORD-1028-BQ)
+# The calculus lane
 
 Bank problems whose answer is a definite integral. Mathlib's interval-integral rules (the fundamental theorem of
 calculus, already proven there) give each exact value; nothing is estimated or rounded.

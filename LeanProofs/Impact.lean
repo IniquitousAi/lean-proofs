@@ -2,7 +2,7 @@ import Mathlib
 import LeanProofs.Credit
 
 /-!
-# The impact estimate beside a leaderboard score (ORD-1120-IMPACTMATH1, ORD-1120-LEADERGATE1)
+# The impact estimate beside a leaderboard score
 
 A person's data rows each carry a value `x i` and a weight `w i` (label points times source trust
 times the person's standing). The impact estimate is their weighted mean, shown with a band
@@ -71,7 +71,7 @@ theorem trust_bounded (founder verified : Bool) : 0 < trust founder verified ∧
 theorem verified_raises_trust : trust false false < trust false true := by
   unfold trust; norm_num
 
-/-! ## Predictions (ORD-1120-PREDICT1): labeled, scored, and never part of work score or rank -/
+/-! ## Predictions: labeled, scored, and never part of work score or rank -/
 
 /-- What a logged row is: work that earns credit, a prediction, or a taste call. -/
 inductive Kind | work | prediction | taste

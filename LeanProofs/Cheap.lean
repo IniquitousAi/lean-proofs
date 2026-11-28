@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The cheap lane (ORD-1027-AK step 3)
+# The cheap lane
 
 Bank problems whose answer is a finite count, proven by the kernel counting every case.
 p32 is a limit, not a count: its chance of having won within n moves is proven to close in on 4/7 by a factor

@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The waiting lane (ORD-1028-BQ)
+# The waiting lane
 
 Bank problems that ask how long you wait on average. Each is the full expected value, written out as a sum over every
 possible wait with its exact chance, proven equal to the bank's answer. Nothing is simulated or rounded.

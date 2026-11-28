@@ -1,7 +1,7 @@
 import Mathlib
 
 /-!
-# The roots lane (ORD-1028-BQ)
+# The roots lane
 
 Bank problems that ask for a root. Each proof shows both halves: the answer works, and it is the only one that does.
 -/
