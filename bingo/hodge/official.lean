@@ -1,6 +1,1 @@
--- Official statement for Hodge card
--- Source: Clay Institute Millennium Problem, Hodge Conjecture
--- Reference: https://www.claymath.org/millennium-problems/hodge-conjecture
--- This statement is marked OPEN (sorry allowed only here)
-
-theorem hodge_conjecture : False := by sorry
+-- No published official formal statement yet; see https://www.claymath.org/millennium-problems/hodge-conjecture

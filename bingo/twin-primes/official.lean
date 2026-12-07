@@ -1,6 +1,5 @@
--- Official statement for Twin primes card
--- Source: formal-conjectures/FormalConjectures/Wikipedia/TwinPrimes.lean
--- Reference: https://en.wikipedia.org/wiki/Twin_prime
--- This statement is marked OPEN (sorry allowed only here)
-
-theorem twin_primes_conjecture : False := by sorry
+-- Verbatim copy from FormalConjectures/Wikipedia/TwinPrimes.lean
+-- Source: FormalConjectures/Wikipedia/TwinPrimes.lean
+theorem twin_primes :
+    {p : ℕ | Prime p ∧ Prime (p + 2)}.Infinite := by
+  sorry

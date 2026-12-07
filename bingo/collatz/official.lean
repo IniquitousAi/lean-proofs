@@ -1,6 +1,4 @@
--- Official statement for Collatz card
--- Source: formal-conjectures/FormalConjectures/Wikipedia/CollatzConjecture.lean
--- Reference: https://en.wikipedia.org/wiki/Collatz_conjecture
--- This statement is marked OPEN (sorry allowed only here)
-
-theorem collatz_conjecture : False := by sorry
+-- Verbatim copy from FormalConjectures/Wikipedia/CollatzConjecture.lean
+-- Source: FormalConjectures/Wikipedia/CollatzConjecture.lean
+theorem collatz_conjecture (n : ℕ) (hn : n > 0) : ∃ m, collatzStep^[m] n = 1 := by
+  sorry
