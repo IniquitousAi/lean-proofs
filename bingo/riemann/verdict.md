@@ -1,4 +1,4 @@
-Answer: yes
+﻿Answer: yes
 Label: Guess
-Expert lean: GRH Lean proof (lsernau/grh-lean) checked by Xena Project; prize body undecided
-Why: A Lean 4 proof of GRH exists and has been reported as checking. The Clay prize body has not ruled. Most experts believe RH is true.
+Expert lean: most mathematicians expect RH is true; Clay Mathematics Institute lists it as unsolved (https://www.claymath.org/millennium/riemann-hypothesis/)
+Why: Over 10 trillion zeros have been computed on the critical line with no exception, and many proven results already assume it. No accepted proof exists yet.
