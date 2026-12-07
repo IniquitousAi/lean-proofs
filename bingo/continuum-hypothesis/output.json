@@ -1,0 +1,35 @@
+{
+  "card": "Continuum Hypothesis",
+  "cantor_diagonal_witnesses": [
+    {
+      "n": 4,
+      "min_hamming_from_table": 2,
+      "not_in_table": true
+    },
+    {
+      "n": 8,
+      "min_hamming_from_table": 2,
+      "not_in_table": true
+    },
+    {
+      "n": 16,
+      "min_hamming_from_table": 6,
+      "not_in_table": true
+    },
+    {
+      "n": 32,
+      "min_hamming_from_table": 11,
+      "not_in_table": true
+    }
+  ],
+  "max_finite_gap_n20": {
+    "n": 20,
+    "two_pow_n": 1048576,
+    "gap": 1048556
+  },
+  "new_idea_probe": {
+    "idea": "Verify constructive Cantor anti-diagonal separation alongside ZFC forcing independence barrier",
+    "failure_source": "Cantor proves 2^{aleph_0} > aleph_0 cleanly, but ZFC inner models (Godel L gives c=aleph_1) and Cohen forcing extensions (c=aleph_2+) satisfy identical ZFC axioms, leaving 2^{aleph_0} = aleph_1 undecidable without a newly accepted axiom."
+  },
+  "elapsed_ms": 0.348
+}

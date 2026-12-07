@@ -1,0 +1,34 @@
+{
+  "card": "ETH",
+  "schoning_vs_brute": [
+    {
+      "n": 10,
+      "m": 43,
+      "schoning_restarts": 2,
+      "schoning_flips": 46,
+      "theory_4_3_n": 17.8,
+      "brute_2_n": 1024
+    },
+    {
+      "n": 14,
+      "m": 60,
+      "schoning_restarts": 6,
+      "schoning_flips": 251,
+      "theory_4_3_n": 56.1,
+      "brute_2_n": 16384
+    },
+    {
+      "n": 18,
+      "m": 77,
+      "schoning_restarts": 1,
+      "schoning_flips": 34,
+      "theory_4_3_n": 177.4,
+      "brute_2_n": 262144
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Benchmark Schoning (4/3)^n random walk vs 2^n exhaustive 3-SAT to inspect the c > 0 in 2^(c*n) ETH exponent floor",
+    "failure_source": "Schoning & PPSZ shrink the exponent base from 2^n toward ~1.307^n, yet stay strictly exponential 2^(Omega(n)); claimed 2^(o(n)) fall-2026 Lean proofs lack external confirmation against actual ETH."
+  },
+  "elapsed_ms": 1.828
+}

@@ -1,0 +1,48 @@
+{
+  "card": "P = NP",
+  "two_sat_tarjan_P": [
+    {
+      "n": 20,
+      "runs": 10,
+      "ms": 2.006
+    },
+    {
+      "n": 40,
+      "runs": 10,
+      "ms": 4.245
+    },
+    {
+      "n": 60,
+      "runs": 10,
+      "ms": 5.609
+    }
+  ],
+  "three_sat_dpll_critical": [
+    {
+      "n": 12,
+      "m": 51,
+      "runs": 15,
+      "mean_dpll_nodes": 13.1,
+      "ms": 3.142
+    },
+    {
+      "n": 16,
+      "m": 68,
+      "runs": 15,
+      "mean_dpll_nodes": 22.2,
+      "ms": 5.443
+    },
+    {
+      "n": 20,
+      "m": 85,
+      "runs": 15,
+      "mean_dpll_nodes": 32.2,
+      "ms": 7.249
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Contrast linear Tarjan SCC 2-SAT (in P) vs critical-ratio m/n=4.26 3-SAT DPLL branching blowup",
+    "failure_source": "2-SAT reduces cleanly to O(n+m) SCC reachability, whereas 3-SAT clause splitting crosses into NP-complete phase-transition branching where all three classical barriers (relativization, natural proofs, algebrization) block P != NP."
+  },
+  "elapsed_ms": 27.735
+}

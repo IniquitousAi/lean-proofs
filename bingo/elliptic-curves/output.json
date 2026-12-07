@@ -1,0 +1,31 @@
+{
+  "card": "Elliptic curves",
+  "curve": "y^2 = x^3 + 7 (mod 10007)",
+  "G": [
+    8632,
+    5520
+  ],
+  "order_n": 139,
+  "secret_k": 62,
+  "bsgs": {
+    "recovered_k": 62,
+    "steps": 17,
+    "ms": 0.02
+  },
+  "pollard_rho_dp": [
+    {
+      "dp_mask": "0x1",
+      "recovered_k": 62,
+      "steps": 22,
+      "ms": 0.05
+    },
+    {
+      "dp_mask": "0x3",
+      "recovered_k": 62,
+      "steps": 22,
+      "ms": 0.04
+    }
+  ],
+  "new_idea": "Distinguished-point mask width trade-off (0x1 vs 0x3) in low-memory Pollard rho",
+  "failure_source": "Generic ECDLP complexity remains O(sqrt(n)) ~ 2^128 on 256-bit curves like secp256k1; quantum Shor needs thousands of logical qubits"
+}

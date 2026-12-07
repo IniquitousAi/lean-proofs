@@ -1,0 +1,74 @@
+{
+  "card": "BSD",
+  "rank0_curve": {
+    "E": "y^2 = x^3 - x",
+    "known_rank": 0,
+    "torsion_points_on_curve": [
+      true,
+      true,
+      true,
+      false,
+      false
+    ],
+    "partial_euler_product": [
+      {
+        "cutoff": 100,
+        "value": 0.606369
+      },
+      {
+        "cutoff": 500,
+        "value": 0.589981
+      },
+      {
+        "cutoff": 1000,
+        "value": 0.446495
+      },
+      {
+        "cutoff": 3000,
+        "value": 0.496492
+      },
+      {
+        "cutoff": 5000,
+        "value": 0.47207
+      }
+    ]
+  },
+  "rank1_curve": {
+    "E": "y^2 = x^3 - 25x",
+    "known_rank": 1,
+    "infinite_order_point_(-4,6)_on_curve": true,
+    "partial_euler_product": [
+      {
+        "cutoff": 100,
+        "value": 0.164638
+      },
+      {
+        "cutoff": 500,
+        "value": 0.114722
+      },
+      {
+        "cutoff": 1000,
+        "value": 0.11945
+      },
+      {
+        "cutoff": 3000,
+        "value": 0.136642
+      },
+      {
+        "cutoff": 5000,
+        "value": 0.105159
+      }
+    ]
+  },
+  "rank1_below_rank0_at_every_cutoff": true,
+  "hasse_bound_F7": {
+    "curve": "y^2 = x^3 + x + 1",
+    "points": 5,
+    "hasse_ok": true
+  },
+  "new_idea_probe": {
+    "idea": "Compare the s=1 Euler product for a rank-0 curve and a rank-1 curve: BSD predicts L(E,1) != 0 for rank 0 and L(E,1) = 0 for rank 1, so the rank-1 partial product must stay far lower (and trend toward zero).",
+    "failure_source": "Finite partial Euler products cannot prove BSD. The rank-1 product converges to zero only slowly (like 1/sqrt(log N)); the Oct 2026 posted proof covers only ranks 0 and 1 under one condition and higher ranks stay open."
+  },
+  "elapsed_ms": 1637.172
+}

@@ -1,0 +1,33 @@
+{
+  "card": "Twin primes",
+  "limit": 500000,
+  "twin_pairs_count": 4565,
+  "largest_twin_pair": [
+    499691,
+    499693
+  ],
+  "brun_partial_sum": 1.700717,
+  "max_prime_gap": 114,
+  "hardy_littlewood_bands": [
+    {
+      "band": "2-100000",
+      "observed": 1224,
+      "hl_est": 1347.2
+    },
+    {
+      "band": "100000-250000",
+      "observed": 1364,
+      "hl_est": 1368.2
+    },
+    {
+      "band": "250000-500000",
+      "observed": 1977,
+      "hl_est": 2011.3
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Compare Hardy-Littlewood density integral against observed twin primes across 100k-500k bands",
+    "failure_source": "Observed counts track Hardy-Littlewood within ~1-2%, yet Maynard-Tao bounded gaps hit the Selberg parity barrier cleanly at H <= 246 (6 under Elliott-Halberstam), leaving gap = 2 open."
+  },
+  "elapsed_ms": 17.721
+}

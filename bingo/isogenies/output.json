@@ -1,0 +1,31 @@
+{
+  "card": "Isogenies",
+  "base_curve": {
+    "p": 431,
+    "order": 432,
+    "j_orig": 4
+  },
+  "velu_deg3": {
+    "kernel_point": [
+      261,
+      122
+    ],
+    "E1": {
+      "a": 163,
+      "b": 259,
+      "j": 319
+    },
+    "E2": {
+      "a": 405,
+      "b": 65,
+      "j": 150
+    },
+    "homomorphism_pairs_verified": 225,
+    "composed_degree": 9
+  },
+  "new_idea_probe": {
+    "idea": "Compare exact small-p Velu 3-isogeny chain vs Castryck-Decru glue-and-split attack requirements",
+    "failure_source": "Castryck-Decru breaks SIDH because SIDH leaks auxiliary torsion points phi(P_B), phi(Q_B); SQIsign masks torsion images inside F_{p^2} quaternion ideals where no poly-time break holds."
+  },
+  "elapsed_ms": 13.603
+}

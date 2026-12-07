@@ -1,0 +1,40 @@
+{
+  "card": "HAWK",
+  "dimension": 2,
+  "secret_B": [
+    [
+      -2,
+      -3
+    ],
+    [
+      -3,
+      -5
+    ]
+  ],
+  "det_B": 1,
+  "gram_Q": [
+    [
+      13,
+      21
+    ],
+    [
+      21,
+      34
+    ]
+  ],
+  "det_Q": 1,
+  "min_nonzero_uTQu": 1,
+  "scrambled_norms2": [
+    1261,
+    3362
+  ],
+  "gauss_recovered_norms2": [
+    1,
+    1
+  ],
+  "new_idea_probe": {
+    "idea": "Recovering secret rotation B from public Gram Q=B^T B via Gram-reduction in 2D vs full N=512 symplectic HAWK",
+    "failure_source": "2D Gram reduction trivially breaks Z^2 LIP; in dimension N=512-1024, structured-lattice + symplectic key-recovery attacks still cut HAWK security roughly in half (triggering its 2026 withdrawal)."
+  },
+  "elapsed_ms": 0.078
+}

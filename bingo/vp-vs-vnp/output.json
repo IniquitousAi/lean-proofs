@@ -1,0 +1,99 @@
+{
+  "card": "VP vs VNP",
+  "all_ones_matrices": [
+    {
+      "n": 2,
+      "permanent": 2,
+      "determinant": 0,
+      "n_factorial": 2
+    },
+    {
+      "n": 3,
+      "permanent": 6,
+      "determinant": 0,
+      "n_factorial": 6
+    },
+    {
+      "n": 4,
+      "permanent": 24,
+      "determinant": 0,
+      "n_factorial": 24
+    },
+    {
+      "n": 5,
+      "permanent": 120,
+      "determinant": 0,
+      "n_factorial": 120
+    },
+    {
+      "n": 6,
+      "permanent": 720,
+      "determinant": 0,
+      "n_factorial": 720
+    },
+    {
+      "n": 7,
+      "permanent": 5040,
+      "determinant": 0,
+      "n_factorial": 5040
+    }
+  ],
+  "random_0_1_cancellation": [
+    {
+      "n": 3,
+      "trials": 200,
+      "det_zero_fraction": 0.635,
+      "max_permanent": 4
+    },
+    {
+      "n": 4,
+      "trials": 200,
+      "det_zero_fraction": 0.655,
+      "max_permanent": 8
+    },
+    {
+      "n": 5,
+      "trials": 200,
+      "det_zero_fraction": 0.555,
+      "max_permanent": 28
+    },
+    {
+      "n": 6,
+      "trials": 200,
+      "det_zero_fraction": 0.58,
+      "max_permanent": 82
+    }
+  ],
+  "gf2_permanent_equals_determinant": [
+    {
+      "n": 2,
+      "trials": 300,
+      "perm_equals_det_mod_2": true
+    },
+    {
+      "n": 3,
+      "trials": 300,
+      "perm_equals_det_mod_2": true
+    },
+    {
+      "n": 4,
+      "trials": 300,
+      "perm_equals_det_mod_2": true
+    },
+    {
+      "n": 5,
+      "trials": 300,
+      "perm_equals_det_mod_2": true
+    },
+    {
+      "n": 6,
+      "trials": 300,
+      "perm_equals_det_mod_2": true
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Test the algebraic reason VP vs VNP is hard: determinant cancels duplicate rows, permanent does not, and over GF(2) the sign vanishes so permanent = determinant.",
+    "failure_source": "No public failure source describes a poly-time permanent algorithm; Valiant (1979) proved #P-hardness of the permanent, and the determinant's alternating sign is exactly what the permanent lacks. The gap is structural, not a missing trick."
+  },
+  "elapsed_ms": 567.708
+}

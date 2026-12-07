@@ -1,0 +1,22 @@
+{
+  "card": "Code-based",
+  "code_params": {
+    "n": 24,
+    "k": 12,
+    "t": 2,
+    "runs": 25,
+    "verified": 25
+  },
+  "prange_isd": {
+    "measured_mean_trials": 11.32,
+    "min_trials": 1,
+    "max_trials": 55,
+    "theoretical_combinatorial_mean": 4.182,
+    "prob_error_in_parity_cols": 0.2391
+  },
+  "new_idea_probe": {
+    "idea": "Compare Prange ISD n=24,k=12,t=2 trial count vs Classic McEliece parameters",
+    "failure_source": "At Classic McEliece 348864 (n=3488, k=2720, t=64), C(n,t)/C(n-k,t) scales exponentially (>2^140 operations)."
+  },
+  "elapsed_ms": 8.048
+}

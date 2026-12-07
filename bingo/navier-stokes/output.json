@@ -1,0 +1,41 @@
+{
+  "card": "Navier-Stokes",
+  "quadratic_blowup": {
+    "ode": "u' = u^2, u(0)=1",
+    "exact_blowup_time": 1.0,
+    "euler_detected_blowup_time": 1.00016,
+    "u_at_detection": 2.9442126721055324e+16
+  },
+  "linear_control": {
+    "ode": "u' = -u",
+    "u_after": 0.006721,
+    "bounded": true
+  },
+  "heat_diffusion": {
+    "scheme": "explicit 1D u_t = u_xx, 64 cells, alpha=0.4",
+    "max_first": 39.69,
+    "max_last": 0.0612,
+    "max_never_rose_above_initial": true
+  },
+  "discrete_recurrence": {
+    "u_n+1 = u_n + u_n^2, u0=1": [
+      1,
+      2,
+      6,
+      42,
+      1806,
+      3263442,
+      10650056950806,
+      113423713055421844361000442,
+      12864938683278671740537145998360961546653259485195806,
+      165506647324519964198468195444439180017513152706377497841851388766535868639572406808911988131737645185442,
+      27392450308603031423410234291674686281194364367580914627947367941608692026226993634332118404582438634929548737283992369758487974306317730580753883429460344956410077034761330476016739454649828385541500213920806
+    ],
+    "doubles_at_least": true
+  },
+  "new_idea_probe": {
+    "idea": "Compare the quadratic nonlinearity (finite-time blow-up) with the diffusive term (bounded smoothing) in a one-dimensional toy of the Navier-Stokes tension.",
+    "failure_source": "The 3D Navier-Stokes existence/blow-up question has no accepted proof; public Lean-checked claims cover only the forced version with an outside push and have no outside review."
+  },
+  "elapsed_ms": 24.947
+}

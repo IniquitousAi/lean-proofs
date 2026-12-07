@@ -1,0 +1,65 @@
+{
+  "card": "Yang-Mills",
+  "wilson_area_law_2d_z2_beta1": [
+    {
+      "area": 1,
+      "expectation": 0.7615941559557649
+    },
+    {
+      "area": 2,
+      "expectation": 0.5800256583859739
+    },
+    {
+      "area": 4,
+      "expectation": 0.33642976438608246
+    },
+    {
+      "area": 9,
+      "expectation": 0.0862010241574217
+    },
+    {
+      "area": 16,
+      "expectation": 0.01281084113841693
+    },
+    {
+      "area": 25,
+      "expectation": 0.0011043076264495696
+    }
+  ],
+  "string_tension_sigma": 0.272341,
+  "area_law_decays_exponentially": true,
+  "correlation_decay_1d_z2": [
+    {
+      "beta": 0.5,
+      "tanh_beta": 0.462117,
+      "correlation_length": 1.295443,
+      "mass_gap_positive": true,
+      "r1": 0.462117,
+      "r4": 0.045605,
+      "r10": 0.00044414
+    },
+    {
+      "beta": 1.0,
+      "tanh_beta": 0.761594,
+      "correlation_length": 3.671861,
+      "mass_gap_positive": true,
+      "r1": 0.761594,
+      "r4": 0.33643,
+      "r10": 0.0656502
+    },
+    {
+      "beta": 2.0,
+      "tanh_beta": 0.964028,
+      "correlation_length": 27.296022,
+      "mass_gap_positive": true,
+      "r1": 0.964028,
+      "r4": 0.86369,
+      "r10": 0.69325752
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Check the exact 2D Z_2 Wilson-loop area law <W>=(tanh beta)^area and the 1D correlation decay, showing the exponential fall-off that signals a positive mass gap.",
+    "failure_source": "This is a finite lattice model, not the continuum 4D Yang-Mills theory. The Nov 2026 Lean check covers only existence; the mass gap (the prize half) has no accepted proof."
+  },
+  "elapsed_ms": 0.032
+}

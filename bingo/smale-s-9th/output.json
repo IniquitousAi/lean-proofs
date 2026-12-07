@@ -1,0 +1,40 @@
+{
+  "card": "Smale's 9th",
+  "klee_minty_rows": [
+    {
+      "d": 3,
+      "pivots": 7,
+      "expected_2d_minus_1": 7,
+      "opt_value": 125
+    },
+    {
+      "d": 4,
+      "pivots": 15,
+      "expected_2d_minus_1": 15,
+      "opt_value": 625
+    },
+    {
+      "d": 5,
+      "pivots": 31,
+      "expected_2d_minus_1": 31,
+      "opt_value": 3125
+    },
+    {
+      "d": 6,
+      "pivots": 63,
+      "expected_2d_minus_1": 63,
+      "opt_value": 15625
+    },
+    {
+      "d": 7,
+      "pivots": 127,
+      "expected_2d_minus_1": 127,
+      "opt_value": 78125
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Execute exact Dantzig Simplex on deformed Klee-Minty cubes d=3..7 to measure exponential 2^d-1 vertex visits vs polynomial polyhedral diameter",
+    "failure_source": "Simplex visits all 2^d-1 vertices on Klee-Minty while IPMs still scale with matrix bit-size/condition number log(chi_bar); Nov 2026 strongly-polynomial LP preprint only machine-checked part of its claim externally."
+  },
+  "elapsed_ms": 1.676
+}

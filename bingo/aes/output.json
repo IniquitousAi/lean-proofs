@@ -1,0 +1,14 @@
+{
+  "card": "AES",
+  "fips197_exact_match": true,
+  "square_4round_attack": {
+    "chosen_plaintexts": 768,
+    "true_k4_hex": "541923185e9752b92afe0e61e058698b",
+    "recovered_k4_hex": "541923185e9752b92afe0e61e058698b",
+    "exact_16_of_16_match": true,
+    "ms": 39.76
+  },
+  "new_idea": "5-round Square integral zero-sum balance probe across all 16 byte positions",
+  "r5_nonzero_balanced_bytes": "16/16 nonzero (integral distinguisher breaks down at round 5)",
+  "failure_source": "MixColumns branch number 5 spreads active byte to all 4 columns by round 4-5; best full AES-128 biclique attack is only ~4x faster than 2^128 brute force"
+}

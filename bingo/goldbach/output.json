@@ -1,0 +1,21 @@
+{
+  "card": "Goldbach",
+  "range_checked": 100000,
+  "evens_checked": 49999,
+  "counterexamples": 0,
+  "largest_minimal_prime": {
+    "p": 293,
+    "two_n": 63274,
+    "q": 62981
+  },
+  "comet_mean_pairs_9k_to_10k_by_mod6": {
+    "0": 215.51,
+    "2": 106.86,
+    "4": 109.47
+  },
+  "new_idea_probe": {
+    "idea": "Measure minimal prime gap & Goldbach comet multiplicity ratio for 2n \u2261 0 mod 6 vs 2,4 mod 6",
+    "failure_source": "Multiples of 6 average ~2x more prime pairs (215.51 vs 106.86/109.47), explaining comet bands empirically, while binary sieve parity barrier blocks circle-method proof for every 2n."
+  },
+  "elapsed_ms": 36.508
+}

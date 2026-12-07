@@ -1,0 +1,54 @@
+{
+  "card": "Unique Games",
+  "odd_cycles_Z2": [
+    {
+      "cycle": "C3",
+      "max_satisfied": 2,
+      "total_edges": 3,
+      "ratio": 0.6667
+    },
+    {
+      "cycle": "C5",
+      "max_satisfied": 4,
+      "total_edges": 5,
+      "ratio": 0.8
+    },
+    {
+      "cycle": "C7",
+      "max_satisfied": 6,
+      "total_edges": 7,
+      "ratio": 0.8571
+    },
+    {
+      "cycle": "C9",
+      "max_satisfied": 8,
+      "total_edges": 9,
+      "ratio": 0.8889
+    }
+  ],
+  "noisy_ug_Z5": [
+    {
+      "noise_eps": 0.0,
+      "edges": 28,
+      "best_satisfied": 28,
+      "sat_ratio": 1.0
+    },
+    {
+      "noise_eps": 0.15,
+      "edges": 23,
+      "best_satisfied": 19,
+      "sat_ratio": 0.8261
+    },
+    {
+      "noise_eps": 0.35,
+      "edges": 27,
+      "best_satisfied": 17,
+      "sat_ratio": 0.6296
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Compare clean Z_2 odd-cycle gap vs noisy Z_5 Unique Games constraint satisfaction threshold",
+    "failure_source": "At noise=0 exact propagation finds 100%, but adding 15-35% edge noise drops greedy satisfaction sharply while distinguishing (1-eps)-satisfiable vs delta-satisfiable instances hits Khot's UGC boundary; posted fall-2026 proof awaits outside review."
+  },
+  "elapsed_ms": 12.41
+}

@@ -1,0 +1,54 @@
+{
+  "card": "ChaCha20",
+  "rfc8439_vector_match": true,
+  "differential_bias_by_round": [
+    {
+      "rounds": 2,
+      "max_bit_bias_from_0.5": 0.5,
+      "best_word_bit_prob": [
+        2,
+        20,
+        0.0
+      ]
+    },
+    {
+      "rounds": 3,
+      "max_bit_bias_from_0.5": 0.063,
+      "best_word_bit_prob": [
+        0,
+        17,
+        0.437
+      ]
+    },
+    {
+      "rounds": 4,
+      "max_bit_bias_from_0.5": 0.0308,
+      "best_word_bit_prob": [
+        4,
+        30,
+        0.5308
+      ]
+    },
+    {
+      "rounds": 5,
+      "max_bit_bias_from_0.5": 0.0327,
+      "best_word_bit_prob": [
+        11,
+        31,
+        0.5327
+      ]
+    },
+    {
+      "rounds": 6,
+      "max_bit_bias_from_0.5": 0.0347,
+      "best_word_bit_prob": [
+        0,
+        20,
+        0.4653
+      ]
+    }
+  ],
+  "ms": 681.39,
+  "new_idea": "Single-bit nonce differential bias scan across rounds 2..6 (all 512 output bits)",
+  "failure_source": "Strong bias at 2-3 rounds collapses to statistical noise (bias <= 0.03) by round 5-6; best PNB attacks top out near 7 of 20 rounds"
+}

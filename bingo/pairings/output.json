@@ -1,0 +1,20 @@
+{
+  "card": "Pairings",
+  "curve": "y^2 = x^3 + x over F_43 (k=2, m=11)",
+  "base_pairing_g": "(26 + 20i)",
+  "bilinearity_4P_7Q": {
+    "lhs": "(11 + 40i)",
+    "rhs": "(11 + 40i)",
+    "equal": true
+  },
+  "mov_ecdlp_reduction": {
+    "true_k": 9,
+    "recovered_k": 9,
+    "order": 11
+  },
+  "new_idea_probe": {
+    "idea": "Compare MOV transfer cost on supersingular k=2 (F_{p^2}) vs TNFS on pairing-friendly BN/BLS12 curves",
+    "failure_source": "Raising embedding degree k >= 12 (BLS12-381/446) pushes F_{p^k} NFS well past 2^128; small-k MOV only breaks low-degree curves."
+  },
+  "elapsed_ms": 0.796
+}

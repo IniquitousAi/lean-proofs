@@ -1,0 +1,73 @@
+{
+  "card": "Riemann",
+  "first_10_nontrivial_zeros": [
+    {
+      "n": 1,
+      "re": "0.5",
+      "im": "14.1347251417",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 2,
+      "re": "0.5",
+      "im": "21.0220396388",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 3,
+      "re": "0.5",
+      "im": "25.0108575801",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 4,
+      "re": "0.5",
+      "im": "30.4248761259",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 5,
+      "re": "0.5",
+      "im": "32.9350615877",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 6,
+      "re": "0.5",
+      "im": "37.5861781588",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 7,
+      "re": "0.5",
+      "im": "40.9187190121",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 8,
+      "re": "0.5",
+      "im": "43.3270732809",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 9,
+      "re": "0.5",
+      "im": "48.0051508812",
+      "abs_re_minus_half": "0.0"
+    },
+    {
+      "n": 10,
+      "re": "0.5",
+      "im": "49.7738324777",
+      "abs_re_minus_half": "0.0"
+    }
+  ],
+  "all_on_critical_line": true,
+  "functional_equation_max_error": "8.9683e-44",
+  "eta_vs_zeta_max_error": "1.1479e-41",
+  "new_idea_probe": {
+    "idea": "Numerically check that the completed zeta Lambda(s)=pi^(-s/2)Gamma(s/2)zeta(s) is symmetric under s -> 1-s and that the first 10 nontrivial zeros sit on Re=1/2, the fixed line of that reflection.",
+    "failure_source": "A finite numerical check cannot prove RH. Public attempts (e.g. finite computations up to large heights) verify zeros on the line but leave the universal statement open; no proof or disproof is accepted."
+  },
+  "elapsed_ms": 257.206
+}

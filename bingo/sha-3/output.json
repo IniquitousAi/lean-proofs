@@ -1,0 +1,13 @@
+{
+  "card": "SHA-3",
+  "fips202_sha3_256_abc_match": true,
+  "cube_distinguisher_keccak_f200": {
+    "2_rounds_dim5_nonzero_bytes": 0,
+    "3_rounds_dim5_nonzero_bytes": 25,
+    "3_rounds_dim9_nonzero_bytes": 0,
+    "4_rounds_dim9_nonzero_bytes": 25,
+    "ms": 41.09
+  },
+  "new_idea": "Higher-order differential cube zero-sum probe comparing dim=5 (2-round) vs dim=9 (3/4-round) on Keccak-f[200]",
+  "failure_source": "Chi doubles algebraic degree every round (2^r); by round 6-8 degree saturates state size, leaving full 24-round SHA-3 unbroken"
+}

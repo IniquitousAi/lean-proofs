@@ -1,0 +1,37 @@
+{
+  "card": "Matrix multiplication",
+  "comparisons": [
+    {
+      "n": 16,
+      "naive_mults": 4096,
+      "strassen_mults": 2401,
+      "mult_ratio": 0.5862,
+      "naive_ms": 0.44,
+      "strassen_ms": 4.086,
+      "exact_equal": true
+    },
+    {
+      "n": 32,
+      "naive_mults": 32768,
+      "strassen_mults": 16807,
+      "mult_ratio": 0.5129,
+      "naive_ms": 2.456,
+      "strassen_ms": 27.477,
+      "exact_equal": true
+    },
+    {
+      "n": 64,
+      "naive_mults": 262144,
+      "strassen_mults": 117649,
+      "mult_ratio": 0.4488,
+      "naive_ms": 18.856,
+      "strassen_ms": 194.518,
+      "exact_equal": true
+    }
+  ],
+  "new_idea_probe": {
+    "idea": "Measure scalar multiplication savings (7^k vs 8^k) vs Python recursion wall-clock crossover for Strassen at n=16,32,64",
+    "failure_source": "Even at n=64 where Strassen cuts scalar multiplications by 55.1% (117,649 vs 262,144), 18 extra matrix additions per recursive split make un-blocked Python Strassen slower in wall time; Galactic Coppersmith-Winograd variants with omega < 2.25 only cross over at astronomical n, while omega = 2 remains open."
+  },
+  "elapsed_ms": 249.912
+}

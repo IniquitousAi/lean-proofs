@@ -1,0 +1,29 @@
+{
+  "card": "Hodge",
+  "CP2": {
+    "h11": 1,
+    "b2": 1,
+    "all_integral_11_classes_algebraic_by_lefschetz": true,
+    "conjugation_symmetric": true,
+    "serre_dual": true
+  },
+  "CP3": {
+    "conjugation_symmetric": true,
+    "serre_dual": true,
+    "euler_characteristic": 4
+  },
+  "quintic_threefold": {
+    "h11": 1,
+    "h21": 101,
+    "h22": 1,
+    "euler_characteristic": -200,
+    "conjugation_symmetric": true,
+    "serre_dual": true,
+    "h11_generator_is_hyperplane_algebraic": true
+  },
+  "new_idea_probe": {
+    "idea": "Check the Hodge-diamond symmetries and the surface case where Lefschetz (1,1) makes every integral (1,1) class algebraic, then test the quintic where the extra classes are (2,1) complex-structure moduli, not algebraic cycles.",
+    "failure_source": "Lefschetz (1,1) settles surfaces, but the general Hodge conjecture for higher-dimensional rational (p,p) classes has no accepted proof; the Oct 2026 posted paper covers only CM abelian varieties."
+  },
+  "elapsed_ms": 0.018
+}

@@ -1,0 +1,30 @@
+{
+  "card": "Collatz",
+  "range_checked": 100000,
+  "all_reached_one": true,
+  "max_steps": {
+    "n": 77031,
+    "steps": 350
+  },
+  "max_peak": {
+    "n": 77671,
+    "peak": 1570824736
+  },
+  "n27_witness": {
+    "steps": 111,
+    "peak": 9232
+  },
+  "mod16_probe": {
+    "contracted_in_6_steps": 13,
+    "unresolved_classes_mod16": [
+      7,
+      11,
+      15
+    ]
+  },
+  "new_idea_probe": {
+    "idea": "Sieve residue classes mod 2^4 to quantify early stopping-time drop ratio",
+    "failure_source": "13/16 classes drop below x0 within 6 steps, but classes [7, 11, 15] mod 16 expand past 6 steps (7 -> 16 steps); finite congruence sieves cannot cover every orbit without an infinite stopping-time proof."
+  },
+  "elapsed_ms": 78.209
+}

@@ -1,0 +1,50 @@
+{
+  "card": "SHA-256",
+  "fips180_exact_match": true,
+  "diffusion_by_steps": [
+    {
+      "steps": 4,
+      "avg_hamming_diff_bits": 37.64,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 8,
+      "avg_hamming_diff_bits": 119.66,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 12,
+      "avg_hamming_diff_bits": 128.48,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 16,
+      "avg_hamming_diff_bits": 127.97,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 20,
+      "avg_hamming_diff_bits": 129.64,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 31,
+      "avg_hamming_diff_bits": 127.72,
+      "ideal_256_half": 128
+    },
+    {
+      "steps": 64,
+      "avg_hamming_diff_bits": 126.11,
+      "ideal_256_half": 128
+    }
+  ],
+  "reduced_4step_prefix24_collision": {
+    "m1": "sfs-2851",
+    "m2": "sfs-6128",
+    "prefix_hex": "c46ea3",
+    "tries": 6129,
+    "ms": 52.74
+  },
+  "new_idea": "Single-bit message-schedule perturbation diffusion sweep from 4 to 64 steps",
+  "failure_source": "Full ARX carry + sigma mixing reaches full 128-bit avalanche by step 12-16; best known preimages stop at 19-20 steps and collisions at 31/64 steps"
+}
